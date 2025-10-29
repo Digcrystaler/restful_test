@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "学习 RESTful API",
+      "description": "完成实践练习",
+      "status": "pending",
+      "createdAt": "2023-10-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "准备晚餐",
+      "description": "购买食材并烹饪",
+      "status": "completed",
+      "createdAt": "2023-10-01T09:00:00Z"
+    }
+  ]
+}
